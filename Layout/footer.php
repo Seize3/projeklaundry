@@ -104,8 +104,8 @@
             <div class="footer-column">
                 <h3>Hubungi Kami</h3>
                 <p><i class="fas fa-map-marker-alt" style="color: #0097a7; margin-right: 8px;"></i> Jl. Utama Laundry No. 12, Bandung</p>
-                <p style="margin-top: 10px;"><i class="fas fa-phone" style="color: #0097a7; margin-right: 8px;"></i> +62 812-3456-7890</p>
-                <p style="margin-top: 10px;"><i class="fab fa-whatsapp" style="color: #0097a7; margin-right: 8px;"></i> +62 812-3456-7890 (Chat Only)</p>
+                <p style="margin-top: 10px;"><i class="fas fa-phone" style="color: #0097a7; margin-right: 8px;"></i> +62 858-1117-4557</p>
+                <p style="margin-top: 10px;"><i class="fab fa-whatsapp" style="color: #0097a7; margin-right: 8px;"></i> +62 858-1117-4557 (Chat Only)</p>
             </div>
         </div>
 

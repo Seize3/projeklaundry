@@ -97,15 +97,16 @@
 <header class="site-header">
     <div class="header-container">
         <div class="logo">
-            <a href="Beranda.php">
+            <a href="index.php">
                 <i class="fas fa-water"></i> FreshWash
             </a>
         </div>
         <nav class="main-nav">
             <ul>
-                <li><a href="Beranda.php">Beranda</a></li>
+                <li><a href="index.php">Beranda</a></li>
                 <li><a href="Lokasi.php">Lokasi</a></li>
                 <li><a href="Tentang.php">Tentang Kami</a></li>
+                <li><a href="PantauLaundry.php">Pantau Laundry</a></li>
             </ul>
         </nav>
     </div>

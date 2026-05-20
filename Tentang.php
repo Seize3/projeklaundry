@@ -197,7 +197,7 @@ include 'layout/header.php';
         <div class="about-container">
             
             <div class="about-image-wrapper">
-                <img src="outlet.jpg" alt="Fresh Wash Outlet" class="about-img">
+                <img src="rumah.png" alt="Fresh Wash Outlet" class="about-img">
                 
                 <div class="experience-badge">
                     <span class="badge-number">3</span>
@@ -206,7 +206,6 @@ include 'layout/header.php';
             </div>
 
             <div class="about-content">
-                <span class="sub-title-kr">회사 소개</span>
                 <h2 class="main-title">Laundry Bersih, Wangi, Higienis, dan Tepat Waktu</h2>
                 
                 <p class="desc-text text-italic">
